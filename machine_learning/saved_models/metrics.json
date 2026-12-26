@@ -1,0 +1,28 @@
+{
+    "validation_results": [
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.9738302934179223,
+            "precision": 0.05448717948717949,
+            "recall": 0.8947368421052632,
+            "f1_score": 0.1027190332326284,
+            "average_precision": 0.8135445925756909
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.999603489294211,
+            "precision": 0.9142857142857143,
+            "recall": 0.8421052631578947,
+            "f1_score": 0.8767123287671232,
+            "average_precision": 0.8657829165620067
+        }
+    ],
+    "test_results": {
+        "model": "Random Forest",
+        "accuracy": 0.9994713283755683,
+        "precision": 0.922077922077922,
+        "recall": 0.7473684210526316,
+        "f1_score": 0.8255813953488372,
+        "average_precision": 0.7993674819606856
+    }
+}
