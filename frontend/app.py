@@ -5,7 +5,7 @@ import pandas as pd
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://fraudshield-ai-peut.onrender.com"
 RISK_COLORS = {"Low": "#2fbf8f", "Medium": "#f2b441", "High": "#ef5b6b"}
 
 st.set_page_config(page_title="FraudShield AI", page_icon="🛡️",
